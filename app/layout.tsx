@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     images: ['/images/hero.jpeg'],
     type: 'website',
   },
-  verification: {
-    google: 'U7DA9ft_h0RsHI1',
+verification: {
+    google: 'U7DA9ft_h0RsHI1YdQsOlwYS24t8qix6p8DjX4Yafoc',
   },
 }
 
